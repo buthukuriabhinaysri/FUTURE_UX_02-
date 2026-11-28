@@ -1,4 +1,4 @@
-# FUTURE_UX_02-
+<img width="955" height="496" alt="image" src="https://github.com/user-attachments/assets/cb9837ac-31cb-4969-9e07-6faaff1007d2" /># FUTURE_UX_02-
 Task 2 – BookEase: Appointment Booking Mobile App UI/UX Design | Future Interns Internship
 BookEase – Appointment Booking App
 
@@ -35,7 +35,8 @@ Key Features
 
 Figma Prototype
 
-Link: Add your Figma prototype link here.
+Link: https://www.figma.com/proto/kRQk7fZU8g9ApcfaT1oiTI/Untitled?node-id=2-3&p=f&t=KdEXgRtC6ANGpyU9-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=2%3A3
+
 
 Internship Details
 
